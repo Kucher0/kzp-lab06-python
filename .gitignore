@@ -1,0 +1,18 @@
+target/
+.idea/
+*.iml
+.vscode/
+*.class
+.DS_Store
+Thumbs.db
+
+# Python
+.venv/
+.venv-*/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+reports/*.txt
