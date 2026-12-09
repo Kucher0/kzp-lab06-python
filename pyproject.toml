@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "kzp-data-report"
-version = "0.1.0"
-description = "CSV report for the movie catalog (lab 6, variant 8)"
+version = "0.2.0"
+description = "CSV movie catalog report with object-oriented model (labs 6 and 7, variant 8)"
 requires-python = ">=3.11"
 
 [project.optional-dependencies]
@@ -13,10 +13,11 @@ dev = ["pytest>=8.0", "ruff>=0.8", "build>=1.2"]
 
 [project.scripts]
 kzp-lab06 = "kzp_lab06.cli:main"
+kzp-lab07 = "kzp_lab07.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
-include = ["kzp_lab06*"]
+include = ["kzp_lab06*", "kzp_lab07*"]
 
 [tool.pytest.ini_options]
 addopts = "-q"
