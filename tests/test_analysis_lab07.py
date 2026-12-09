@@ -27,8 +27,11 @@ def test_top_directors_uses_shared_protocol(movies) -> None:
     result = top_directors(movies)
     assert result[0][0] == "Режисер 1"
     assert result[0][1] == pytest.approx(
-        (FeatureFilm("A", "Режисер 1", 2000, 120, 9).recommendation_score()
-         + Documentary("B", "Режисер 1", 2001, 90, 8).recommendation_score()) / 2
+        (
+            FeatureFilm("A", "Режисер 1", 2000, 120, 9).recommendation_score()
+            + Documentary("B", "Режисер 1", 2001, 90, 8).recommendation_score()
+        )
+        / 2
     )
 
 

@@ -18,21 +18,22 @@ def load_movies_from_row(row: str):
     from kzp_lab07.loader import build_movie
 
     title, director, year, duration, rating = row.split(",")
-    return build_movie({
-        "title": title,
-        "director": director,
-        "year": year,
-        "duration": duration,
-        "rating": rating,
-    })
+    return build_movie(
+        {
+            "title": title,
+            "director": director,
+            "year": year,
+            "duration": duration,
+            "rating": rating,
+        }
+    )
 
 
 def test_cli_success_and_error(tmp_path) -> None:
     source = tmp_path / "movies.csv"
     output = tmp_path / "report.txt"
     source.write_text(
-        "title,director,year,duration,rating\n"
-        "A,Director,2000,120,9.0\n",
+        "title,director,year,duration,rating\nA,Director,2000,120,9.0\n",
         encoding="utf-8",
     )
     assert main([str(source), str(output)]) == 0

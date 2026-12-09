@@ -11,9 +11,7 @@ NO_DATA = "немає даних"
 def format_report(movies: list[Movie], summary: ReportSummary) -> str:
     """Зберігає основні рядки звіту ЛР6 і додає рейтинг режисерів."""
     selected = top_rated_movies(movies)
-    average_text = (
-        NO_DATA if summary.average_rating is None else f"{summary.average_rating:.2f}"
-    )
+    average_text = NO_DATA if summary.average_rating is None else f"{summary.average_rating:.2f}"
     longest_year = next(
         (movie.year for movie in selected if movie.title == summary.longest_title),
         None,

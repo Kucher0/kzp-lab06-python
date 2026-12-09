@@ -26,9 +26,7 @@ def test_build_movie_rejects_invalid_values() -> None:
 def test_load_movies_from_csv(tmp_path) -> None:
     path = tmp_path / "movies.csv"
     path.write_text(
-        "title,director,year,duration,rating\n"
-        "A,Director,2000,120,8.0\n"
-        "B,Director,2001,90,7.0\n",
+        "title,director,year,duration,rating\nA,Director,2000,120,8.0\nB,Director,2001,90,7.0\n",
         encoding="utf-8",
     )
     movies = load_movies(path)
