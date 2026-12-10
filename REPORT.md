@@ -104,7 +104,6 @@ python -m venv .venv-wheel
 
 ## 12. GitHub Actions
 `.github/workflows/python.yml`: Ubuntu, Windows, macOS; Python 3.12.
-Запуск CI: <посилання>. Wheel-артефакт: <посилання>. Git-тег: <тег>.
 
 ## 13. GitHub Issues і Pull Request
 | № Issue | Зміна | Перевірка |
